@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block content %}
+<form method="post" action="/feedback">
+    <input name="name" placeholder="Your name" required><br>
+    <input name="email" type="email" placeholder="Your email" required><br>
+    <textarea name="message" placeholder="Your message" required></textarea><br>
+    <button type="submit">Submit</button>
+</form>
+{% endblock %}
